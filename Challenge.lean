@@ -23,10 +23,11 @@ def A1 : Int := 35256392432
 def C : Int := A1^2 - A0*A1 - A0^2
 
 /-- Fibonacci-like sequence with the indicated initial values. -/
-def A : Nat -> Int
-| 0 => A0
-| 1 => A1
-| n+2 => A (n+1) + A n
+def A (n : Nat) : Int :=
+  (Nat.rec (motive := fun _ => Int × Int)
+    (A0, A1)
+    (fun _ p => (p.2, p.2 + p.1))
+    n).1
 
 /-- Quadratic invariant evaluated at consecutive sequence terms. -/
 def Q (n : Nat) : Int :=
