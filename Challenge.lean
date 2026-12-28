@@ -1,6 +1,7 @@
 module
 
-public import Mathlib.Data.Int.Basic
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Tactic
 
 public section
 
