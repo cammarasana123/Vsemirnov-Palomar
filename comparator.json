@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Vsemirnov.completed_square_identity",
+    "Vsemirnov.no_square_2_even",
+    "Vsemirnov.no_square_2_odd",
+    "Vsemirnov.no_square_3_odd",
+    "Vsemirnov.no_square_5_even",
+    "Vsemirnov.no_square_7_odd",
+    "Vsemirnov.no_square_11_even",
+    "Vsemirnov.no_square_17_even",
+    "Vsemirnov.no_square_19_even",
+    "Vsemirnov.no_square_23_odd",
+    "Vsemirnov.no_square_31_even",
+    "Vsemirnov.no_square_41_even",
+    "Vsemirnov.no_square_47_odd",
+    "Vsemirnov.no_square_61_even",
+    "Vsemirnov.no_square_107_even",
+    "Vsemirnov.no_square_181_even",
+    "Vsemirnov.no_square_541_even",
+    "Vsemirnov.no_square_1103_odd",
+    "Vsemirnov.no_square_2521_even"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,60 @@
+version: "v0.4"
+project:
+  name: "Modular obstructions for the Vsemirnov Fibonacci-like sequence"
+  description: >-
+    Lean 4 formalization of the completed-square identity and eighteen
+    integer nonexistence statements for the prime and parity pairs in
+    the modular certificates associated with the Vsemirnov sequence.
+    Each exclusion quantifies over all natural exponents and integer square roots.
+  authors:
+    - name: "Simone Cammarasana"
+      github: "cammarasana123"
+  responsible_maintainers: ["Simone Cammarasana"]
+  license: "MIT"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11B39", "11D61"]
+sources:
+  - title: "Prime-Power-Free Fibonacci-Like Sequences: Lean 4 Formalizations of Nicol and Vsemirnov Constructions"
+    authors: ["Simone Cammarasana"]
+    id: "10.5281/zenodo.25725831"
+    location: "https://zenodo.org/records/25725831"
+    type: "formalization"
+    relationship: "adapts"
+    note: "Source of the original invariant proof and finite certificate data. This adaptation lifts the Vsemirnov certificates to integer nonexistence statements."
+  - title: "A New Fibonacci-like Sequence of Composite Numbers"
+    authors: ["M. Vsemirnov"]
+    location: "Journal of Integer Sequences 7 (2004), Article 04.3.7"
+    type: "article"
+    relationship: "background"
+    note: "Source of the initial values and covering construction."
+status:
+  scope: >-
+    The submission targets the completed-square identity and the modular
+    exclusions for eighteen specified prime/parity pairs. The covering
+    argument, the connection of the pairs to all sequence indices, and the
+    final prime-power-free theorem are outside this formalization's scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2"]
+      framework: "ChatGPT"
+      tool_setup: "AI-assisted adaptation of the supplied Lean sources; Python enumeration of certificate witnesses; Lean tactics in the proposed proofs."
+      cost:
+        spend_usd: "not tracked"
+      prompting_notes: "Adapt the existing Vsemirnov certificates to a Palomar Challenge/Solution pair without native_decide."
+  spend_usd: "not tracked"
+  notes: "The original proof development was supplied by the author. Its historical automation details require author confirmation. The present adaptation was generated with AI assistance."
+fidelity:
+  divergences: "The finite Vsemirnov certificate checks are expressed as integer nonexistence statements. The complete sequence-level result is outside scope."
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "All 19 Solution theorems compile successfully in Lean 4.37.1 and depend exclusively on the three standard axioms. Independent Comparator verification is pending."
+acknowledgements: "Lean and Mathlib; Vsemirnov's original construction."

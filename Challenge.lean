@@ -1,0 +1,130 @@
+module
+
+public import Mathlib.Data.Int.Basic
+
+public section
+
+/-! # Modular obstructions for the Vsemirnov Fibonacci-like sequence
+The initial values are those of Vsemirnov (2004). The completed-square
+identity and the 18 obstructions are stated over the integers. In each
+obstruction, k is an arbitrary natural exponent and z an arbitrary integer.
+The even/odd suffix refers to the sequence-index parity in the identity.
+-/
+
+namespace Vsemirnov
+
+/-- Initial value at index zero. -/
+def A0 : Int := 106276436867
+/-- Initial value at index one. -/
+def A1 : Int := 35256392432
+
+/-- Initial value of the alternating quadratic invariant. -/
+def C : Int := A1^2 - A0*A1 - A0^2
+
+/-- Fibonacci-like sequence with the indicated initial values. -/
+def A : Nat -> Int
+| 0 => A0
+| 1 => A1
+| n+2 => A (n+1) + A n
+
+/-- Quadratic invariant evaluated at consecutive sequence terms. -/
+def Q (n : Nat) : Int :=
+  (A (n+1))^2 - (A (n+1)) * (A n) - (A n)^2
+
+/-- The completed-square identity for every natural sequence index. -/
+theorem completed_square_identity (n : Nat) :
+    (2 * A (n+1) - A n)^2 =
+      5 * (A n)^2 + 4 * C * (-1 : Int)^n := by
+  sorry
+
+/-- Modular exclusion for p = 2, index parity 0, and every natural exponent. -/
+theorem no_square_2_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((2 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 2, index parity 1, and every natural exponent. -/
+theorem no_square_2_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((2 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 3, index parity 1, and every natural exponent. -/
+theorem no_square_3_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((3 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 5, index parity 0, and every natural exponent. -/
+theorem no_square_5_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((5 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 7, index parity 1, and every natural exponent. -/
+theorem no_square_7_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((7 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 11, index parity 0, and every natural exponent. -/
+theorem no_square_11_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((11 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 17, index parity 0, and every natural exponent. -/
+theorem no_square_17_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((17 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 19, index parity 0, and every natural exponent. -/
+theorem no_square_19_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((19 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 23, index parity 1, and every natural exponent. -/
+theorem no_square_23_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((23 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 31, index parity 0, and every natural exponent. -/
+theorem no_square_31_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((31 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 41, index parity 0, and every natural exponent. -/
+theorem no_square_41_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((41 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 47, index parity 1, and every natural exponent. -/
+theorem no_square_47_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((47 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 61, index parity 0, and every natural exponent. -/
+theorem no_square_61_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((61 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 107, index parity 0, and every natural exponent. -/
+theorem no_square_107_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((107 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 181, index parity 0, and every natural exponent. -/
+theorem no_square_181_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((181 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 541, index parity 0, and every natural exponent. -/
+theorem no_square_541_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((541 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 1103, index parity 1, and every natural exponent. -/
+theorem no_square_1103_odd (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((1103 : Int)^2)^k + (55194366361135497966436 : Int) := by
+  sorry
+
+/-- Modular exclusion for p = 2521, index parity 0, and every natural exponent. -/
+theorem no_square_2521_even (k : Nat) (z : Int) :
+    z^2 ≠ 5 * ((2521 : Int)^2)^k + (-55194366361135497966436 : Int) := by
+  sorry
+
+end Vsemirnov
