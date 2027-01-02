@@ -21,3 +21,6 @@ import Solution
 #print axioms Vsemirnov.no_square_541_even
 #print axioms Vsemirnov.no_square_1103_odd
 #print axioms Vsemirnov.no_square_2521_even
+#print axioms Vsemirnov.original_compatible
+#print axioms Vsemirnov.prime_power_free
+#print axioms Vsemirnov.covering_counterexample

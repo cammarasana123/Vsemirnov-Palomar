@@ -20,7 +20,10 @@
     "Vsemirnov.no_square_181_even",
     "Vsemirnov.no_square_541_even",
     "Vsemirnov.no_square_1103_odd",
-    "Vsemirnov.no_square_2521_even"
+    "Vsemirnov.no_square_2521_even",
+    "Vsemirnov.original_compatible",
+    "Vsemirnov.prime_power_free",
+    "Vsemirnov.covering_counterexample"
   ],
   "permitted_axioms": [
     "propext",
